@@ -1,9 +1,9 @@
 "https://calomel.org/freebsd_network_tuning.html":https://calomel.org/freebsd_network_tuning.html
 
 /etc/sysctl.conf
+
 <pre>
 net.inet.tcp.syncache.rexmtlimit=0
-
 #performance
 net.inet.ip.maxfragpackets=0     # (default 13687)
 net.inet.ip.maxfragsperpacket=0  # (default 16)
