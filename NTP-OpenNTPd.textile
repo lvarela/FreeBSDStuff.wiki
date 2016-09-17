@@ -1,8 +1,12 @@
+<pre>
 sudo bsdconfig (set timezone)
+</pre>
 
 Now enable openntpd in /etc/rc.conf, and disable the system default ntpd if it’s running.
 
+<pre>
 openntpd_enable="YES"
+</pre>
 
 <pre>
 sudo pkg install openntpd
