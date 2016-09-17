@@ -1,5 +1,3 @@
-h1. ZFS
-
 *ZFS root in rw mode (single user)*
 <pre>
 zfs set readonly=off tank/root
