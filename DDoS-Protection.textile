@@ -1,6 +1,5 @@
 "https://calomel.org/freebsd_network_tuning.html":https://calomel.org/freebsd_network_tuning.html
 
-
 /etc/sysctl.conf
 <pre>
 net.inet.tcp.syncache.rexmtlimit=0
@@ -9,7 +8,6 @@ net.inet.tcp.syncache.rexmtlimit=0
 net.inet.ip.maxfragpackets=0     # (default 13687)
 net.inet.ip.maxfragsperpacket=0  # (default 16)
 net.inet.ip.rtexpire=10
-
 </pre>
 
 h3. DoS Mitigation
