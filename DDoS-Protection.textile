@@ -1,6 +1,4 @@
-h1. Sysctl
-
-https://calomel.org/freebsd_network_tuning.html
+"https://calomel.org/freebsd_network_tuning.html":https://calomel.org/freebsd_network_tuning.html
 
 
 /etc/sysctl.conf
