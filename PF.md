@@ -22,7 +22,7 @@ pass out quick on $ext_if inet proto tcp from $ext_if to any port $tcp_out
 block log all
 ```
 
-*DShield Block List*
+**DShield Block List**
 ```
 /usr/local/bin/wget -q -O - http://feeds.dshield.org/block.txt | egrep -v '#|Start' | awk '{print $1 "/24"}' | sed -n '4,50p;50p' > /etc/pf.blocklist.dshield && pfctl -f /etc/pf.conf
 ```
