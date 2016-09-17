@@ -1,3 +1,11 @@
+*Snapshot and send it to gzip*
+
+<pre>
+zfs snapshot zroot/home@now
+sudo zfs send zroot/usr/home@now | gzip -9 > /mnt/backup/home.gz
+</pre>
+
+
 *ZFS root in rw mode (single user)*
 
 <pre>
