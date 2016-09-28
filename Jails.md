@@ -8,6 +8,13 @@ jail_enable="YES"
 jail_list="j1 j2 j3"  #start this jails on boot
 ```
 
+### Create ZFS pool
+```
+zfs create -o mountpoint=/usr/local/jails zroot/jails
+zfs create zroot/jails/j1
+```
+
+
 ### Create Jail
 ```
 #get base ans uncompress to a jail named j1
