@@ -1,4 +1,4 @@
-Example /etc/pf.conf
+Example standard/cookie cutter /etc/pf.conf
 ```
 ext_if = "vtnet0" 
 tcp_in = "{443, 80, 22}" 
@@ -22,9 +22,19 @@ pass out quick on $ext_if inet proto tcp from $ext_if to any port $tcp_out
 block log all
 ```
 
+[[PF files for Jails]]
+
+**sshguard**
+```
+table <sshguard> persist
+block in proto tcp from <sshguard>
+```
+
 **DShield Block List**
 ```
 /usr/local/bin/wget -q -O - http://feeds.dshield.org/block.txt | egrep -v '#|Start' | awk '{print $1 "/24"}' | sed -n '4,50p;50p' > /etc/pf.blocklist.dshield && pfctl -f /etc/pf.conf
 ```
+
+
 
 
