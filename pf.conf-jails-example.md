@@ -1,4 +1,4 @@
-`
+```
 ext_if = "vmx0" 
 int_if = "lo1" 
 jail_if = $int_if:network
@@ -27,4 +27,4 @@ pass in quick on $ext_if inet proto tcp from any to $ext_if port $tcp_in
 pass out quick on $ext_if inet proto tcp from $ext_if to any port $tcp_out
 
 block log all
-`
+```
