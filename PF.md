@@ -22,7 +22,7 @@ pass out quick on $ext_if inet proto tcp from $ext_if to any port $tcp_out
 block log all
 ```
 
-[[PF files for Jails]]
+[[pf.conf jails example]]
 
 **sshguard**
 ```
