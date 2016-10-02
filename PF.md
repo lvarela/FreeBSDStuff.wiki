@@ -1,4 +1,4 @@
-Example standard/cookie cutter /etc/pf.conf
+### Example standard/cookie cutter /etc/pf.conf
 ```
 ext_if = "vtnet0" 
 tcp_in = "{443, 80, 22}" 
