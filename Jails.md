@@ -11,7 +11,13 @@ jail_list="j1 j2 j3"  #start this jails on boot
 ### Create ZFS pool
 ```
 zfs create -o mountpoint=/usr/local/jails zroot/jails
+#optional
+zfs set compression=lz4 zroot/jails
+
+#create the jail pool
 zfs create zroot/jails/j1
+
+
 ```
 
 
