@@ -22,6 +22,18 @@ pass out quick on $ext_if inet proto tcp from $ext_if to any port $tcp_out
 block log all
 ```
 
+###Prevent DoS and Minor DDoS
+```
+table <badhosts> persist
+block in quick from <badhosts>
+
+pass in proto tcp from any to any port 80 synproxy state
+
+pass in quick proto tcp from any to any port $tcp_services keep state \
+        (max-src-conn-rate 100/10, overload <badhosts> flush global)
+```
+
+
 [[pf.conf jails example]]
 
 **sshguard**
