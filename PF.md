@@ -9,6 +9,12 @@ udp_in = "{67,68,161,162}"
 
 scrub in on $ext_if all fragment reassemble
 
+antispoof quick for ($ext_if) inet
+
+#if no ipv6 is needed
+block return out quick inet6 all
+block in quick inet6 all
+
 pass out quick on $ext_if inet proto udp from $ext_if to port $udp_out
 pass in quick on $ext_if inet proto udp from any to $ext_if port $udp_in
 
