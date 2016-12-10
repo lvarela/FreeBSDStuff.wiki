@@ -28,7 +28,7 @@ pass out quick on $ext_if inet proto tcp from $ext_if to any port $tcp_out
 block log all
 ```
 
-###Prevent DoS and Minor DDoS
+###Prevent DoS and Minor DDoS, only use synproxy while attacked
 ```
 table <badhosts> persist
 block in quick from <badhosts>
