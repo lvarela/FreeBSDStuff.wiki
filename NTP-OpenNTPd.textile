@@ -10,6 +10,6 @@ openntpd_enable="YES"
 
 <pre>
 sudo pkg install openntpd
-sudo ntpdate pool.ntp.org
+sudo ntpdate pool.ntp.org or sudo ntpdate -u 0.pool.ntp.org
 sudo service openntpd start
 </pre>
