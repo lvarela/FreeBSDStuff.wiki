@@ -5,4 +5,6 @@
 ```
 spamd_enable="YES"  
 spamd_flags="-i 192.168.1.2 -p 783 -A 192.168.1.5,192.168.1.34"
+
+vim /usr/local/etc/mail/spamassassin/local.cf
 ```
