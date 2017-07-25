@@ -1,7 +1,7 @@
 
 **Packages**
 ```
-sudo pkg install -y tomcat85
+sudo pkg install -y tomcat85 wget mc iftop ncdu
 
 ```
 
@@ -16,3 +16,13 @@ export CATALINA_HOME
 JAVA_VERSION="1.8+"
 export JAVA_VERSION
 ```
+```
+wget https://www.bouncycastle.org/download/bcprov-jdk15on-154.jar /usr/local/openjdk8/jre/lib/ext/
+```
+
+
+
+
+
+
+
