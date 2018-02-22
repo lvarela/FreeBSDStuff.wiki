@@ -24,16 +24,16 @@ zfs create zroot/jails/j1
 ### Create Jail
 ```
 #get base ans uncompress to a jail named j1
-fetch http://ftp.freebsd.org/pub/FreeBSD/releases/amd64/amd64/10.3-RELEASE/base.txz -o /tmp/base.txz
-fetch http://ftp.freebsd.org/pub/FreeBSD/releases/amd64/amd64/10.3-RELEASE/lib32.txz -o /tmp/lib32.txz
-fetch http://ftp.freebsd.org/pub/FreeBSD/releases/amd64/amd64/10.3-RELEASE/ports.txz -o /tmp/ports.txz
+fetch http://ftp.freebsd.org/pub/FreeBSD/releases/amd64/amd64/11.1-RELEASE/base.txz -o /tmp/base.txz
+fetch http://ftp.freebsd.org/pub/FreeBSD/releases/amd64/amd64/11.1-RELEASE/lib32.txz -o /tmp/lib32.txz
+fetch http://ftp.freebsd.org/pub/FreeBSD/releases/amd64/amd64/11.1-RELEASE/ports.txz -o /tmp/ports.txz
 tar -xvf /tmp/base.txz -C /usr/local/jails/j1
 tar -xvf /tmp/lib32.txz -C /usr/local/jails/j1
 tar -xvf /tmp/ports.txz -C /usr/local/jails/j1
 
 #update jail
-env UNAME_r=10.3-RELEASE freebsd-update -b /usr/local/jails/j1 fetch install
-env UNAME_r=10.3-RELEASE freebsd-update -b /usr/local/jails/j1 IDS
+env UNAME_r=11.1-RELEASE freebsd-update -b /usr/local/jails/j1 fetch install
+env UNAME_r=11.1-RELEASE freebsd-update -b /usr/local/jails/j1 IDS
 cp /etc/resolv.conf /usr/local/jails/j1/etc/
 echo hostname=\"j1\" > /usr/local/jails/j1/etc/rc.conf
 ```
