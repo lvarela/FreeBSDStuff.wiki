@@ -55,5 +55,5 @@ j1 {
 ### Start a jail
 `jail -c j1`
 ### Enter a jail shell, 1 is the jail id [jls]
-`jexec 1 /bin/tcsh`
+`jexec j1`
 
