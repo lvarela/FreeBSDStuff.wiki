@@ -36,7 +36,7 @@ uuid="ff0889cc-d416-1122-adc1-d43d7ef8fae1"
 
 
 
-##example rc.conf (with hetzner networking, bhyve and jails in the same server)
+### example rc.conf (with hetzner networking, bhyve and jails in the same server)
 ```
 ifconfig_re0="inet 192.168.1.20 netmask 255.255.255.192"
 ifconfig_re0_alias0="inet 192.168.90.121 netmask 255.255.255.224 broadcast 192.168.90.127"
@@ -62,7 +62,7 @@ jail_enable="YES"
 jail_list="j1 j2"
 ```
 
-##example pf.conf (for jails)
+### example pf.conf (for jails)
 ```
 ext_if="re0"
 int_if = "lo1"
