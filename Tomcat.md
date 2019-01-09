@@ -1,21 +1,16 @@
-
 **Packages**
 ```
-sudo pkg install -y tomcat85 wget mc iftop ncdu
-
+doas pkg install -y tomcat9 
 ```
 
-**Enviroment**
+**rc.conf**
 ```
-vim /usr/local/apache-tomcat-8.5/bin/setenv.sh
+tomcat9_enable="YES"
+tomcat9_java_opts="-server -Djava.security.properties=/etc/java.security  -Dfile.encoding=ISO-8859-1 -Djava.net.preferIPv4Stack=true -Xms256m -Xmx1024m"
+tomcat9_env="CATALINA_HOME=/usr/local/apache-tomcat-9.0"
 ```
-Copy/Paste
-```
-CATALINA_HOME=/usr/local/apache-tomcat-8.5
-export CATALINA_HOME
-JAVA_VERSION="1.8+"
-export JAVA_VERSION
-```
+
+**bouncycastle library**
 ```
 wget https://www.bouncycastle.org/download/bcprov-jdk15on-154.jar /usr/local/openjdk8/jre/lib/ext/
 ```
