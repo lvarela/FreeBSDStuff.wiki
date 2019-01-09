@@ -60,5 +60,29 @@ vm_dir="zfs:zroot/vm"
 vm_list="obsd1"
 jail_enable="YES"
 jail_list="j1 j2"
+```
+
+##example pf.conf (for jails)
+```
+ext_if="re0"
+int_if = "lo1"
+external_addr="192.168.1.20"
+internal_net="192.168.0.0/24"
+jailnet = $int_if:network
+
+#NAT
+scrub in all
+nat on $ext_if from $internal_net to any -> $external_addr
+
+#j1
+rdr on $ext_if proto tcp from any to $external_addr port 8080 -> 192.168.0.10 port 80
+rdr on $ext_if proto tcp from any to $external_addr port 9122 -> 192.168.0.10 port 22
+
+#j2
+rdr on $ext_if proto tcp from any to $external_addr port 8081 -> 192.168.0.5 port 80
+rdr on $ext_if proto tcp from any to $external_addr port 9123 -> 192.168.0.5 port 22
+
+pass in all
+pass out all
 
 ```
