@@ -54,6 +54,6 @@ j1 {
 ```
 ### Start a jail
 `jail -c j1`
-### Enter a jail shell, 1 is the jail id [jls]
+### Enter a jail shell
 `jexec j1`
 
