@@ -1,3 +1,5 @@
+[[badhosts]]
+
 ### Example standard/cookie cutter /etc/pf.conf
 ```
 ext_if = "vtnet0" 
