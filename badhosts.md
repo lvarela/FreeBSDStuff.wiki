@@ -24,5 +24,12 @@ table <pfbadhost> persist file "/etc/pf-badhost.txt"
 block in quick on egress from <pfbadhost> to any
 block out quick on egress from any to <pfbadhost>
 ```
+### test
+```
+su _pfbadhost
+sh /usr/local/bin/pf-badhost.sh
+```
+### reload pf
+'pfctl -f /etc/pf.conf'
 
 
