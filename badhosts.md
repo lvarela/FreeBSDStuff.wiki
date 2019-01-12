@@ -31,7 +31,7 @@ sh /usr/local/bin/pf-badhost.sh
 ### reload pf
 'pfctl -f /etc/pf.conf'
 
-### Code modified for FreeBSD
+### Code modified for FreeBSD (also removed FireHOL lvl 2 and lvl 3
 ```
 # Copyright 2018 Jordan Geoghegan
 
@@ -61,8 +61,8 @@ cd /tmp/pfbadhost
 wget --no-check-certificate https://www.binarydefense.com/banlist.txt
 wget --no-check-certificate https://rules.emergingthreats.net/blockrules/compromised-ips.txt
 wget --no-check-certificate https://rules.emergingthreats.net/fwrules/emerging-Block-IPs.txt
-wget --no-check-certificate https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level3.netset
-wget --no-check-certificate https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level2.netset
+#wget --no-check-certificate https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level3.netset
+#wget --no-check-certificate https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level2.netset
 wget --no-check-certificate https://raw.githubusercontent.com/firehol/blocklist-ipsets/master/firehol_level1.netset
 perl -lne 'print if ! /^\s*(#.*)?$/' *.txt *.netset | sort -uV > pf-badhost.txt
 
