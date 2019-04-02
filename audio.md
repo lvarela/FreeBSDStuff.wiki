@@ -9,7 +9,7 @@ doas sysctl hw.usb.uaudio.default_rate=96000
 doas sysctl hw.snd.vpc_0db=60
 doas sysctl dev.pcm.3.play.vchanformat=s24le:2.0
 doas sysctl dev.pcm.3.play.vchans=8
-doas sysctl dev.pcm.0.play.vchanrate=96000
+doas sysctl dev.pcm.3.play.vchanrate=96000
 doas sysctl hw.snd.maxautovchans=8
 mixer vol 85
 mixer pcm 85
