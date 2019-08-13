@@ -16,5 +16,5 @@ zfs mount -a
 *Send jail to iocage by SSH*
 
 <pre>
-zfs send jails/iocage/jails/720d00e4-63ca-11e5-9f88-0cc47a705d94/root@now | ssh lvarela@10.0.0.1 'zfs recv -F zroot/tmp/720d00e4-63ca-11e5-9f88-0cc47a705d94'
+zfs send jails/iocage/jails/720d00e4-63ca-11e5-9f88-0cc47a705d94/root@now | ssh user@10.0.0.1 'zfs recv -F zroot/tmp/720d00e4-63ca-11e5-9f88-0cc47a705d94'
 </pre>
