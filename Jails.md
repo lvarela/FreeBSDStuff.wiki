@@ -7,7 +7,6 @@ ifconfig_lo1_alias1="inet 10.0.0.3 255.255.255.255"
 jail_enable="YES"  
 jail_list="j1 j2 j3"  #start on boot
 ```
-
 ### Create ZFS pool
 ```
 zfs create -o mountpoint=/usr/local/jails zroot/jails
@@ -57,3 +56,10 @@ j1 {
 ### Enter a jail shell
 `jexec j1`
 
+### Disable Sendmail in rc.conf
+```
+sendmail_enable="NO"
+sendmail_submit_enable="NO"
+sendmail_outbound_enable="NO"
+sendmail_msp_queue_enable="NO"
+```
